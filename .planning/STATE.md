@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-01-11)
 
 **Core value:** Extraction quality — the inventory must capture every valuable atom from source transcripts
-**Current focus:** Phase 5 — LinkedIn Output (In Progress)
+**Current focus:** Phase 6 — UI Core (In Progress)
 
 ## Current Position
 
-Phase: 5 of 8 (LinkedIn Output)
-Plan: 1 of 2 in current phase
+Phase: 6 of 8 (UI Core)
+Plan: 1 of 6 in current phase
 Status: In progress
-Last activity: 2026-01-11 — Completed 05-01-PLAN.md
+Last activity: 2026-01-11 — Completed 06-01-PLAN.md
 
-Progress: █████░░░░░ 50%
+Progress: ██████░░░░ 60%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 10
-- Phases completed: 4
-- Total execution time: ~1.7 hours
+- Total plans completed: 12
+- Phases completed: 5
+- Total execution time: ~1.9 hours
 
 **By Phase:**
 
@@ -31,7 +31,8 @@ Progress: █████░░░░░ 50%
 | 2. Prompt System | 3/3 | Complete |
 | 3. Transcript Ingestion | 2/2 | Complete |
 | 4. Content Extraction | 3/3 | Complete |
-| 5. LinkedIn Output | 1/2 | In progress |
+| 5. LinkedIn Output | 2/2 | Complete |
+| 6. UI Core | 1/6 | In progress |
 
 ## Accumulated Context
 
@@ -74,6 +75,15 @@ Recent decisions affecting current work:
 - Used z.number().min(1).max(10) for priority_score constraint
 - Exported both schema and type for each definition (consistent with Phase 4)
 - LinkedInStrategyOutput registered in schemaRegistry for prompt system use
+- Temperature 0.3, max_tokens 16384 for strategist prompt (matches extraction)
+- runStrategist(inventory) as single entry point for LinkedIn strategy generation
+- Module barrel export at src/lib/strategist/ for clean imports
+
+**Phase 6:**
+- Added path aliases (@/*) in tsconfig.json and vite.config.ts for cleaner imports
+- shadcn/ui with new-york style and slate base color
+- Components copied to src/components/ui/ for customization
+- cn() utility combines clsx + tailwind-merge for class composition
 
 ### Patterns Established
 
@@ -87,6 +97,9 @@ Recent decisions affecting current work:
 - Service modules in `src/services/` for orchestration
 - Cache-first fetching with optional refresh
 - Extraction module at `src/lib/extraction/` with barrel exports
+- Strategist module at `src/lib/strategist/` with barrel exports
+- Path aliases: `@/*` maps to `./src/*` for cleaner imports
+- UI components in `src/components/ui/` (shadcn pattern)
 
 ### Deferred Issues
 
@@ -99,5 +112,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-01-11
-Stopped at: Completed 05-01-PLAN.md
+Stopped at: Completed 06-01-PLAN.md
 Resume file: None

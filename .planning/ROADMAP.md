@@ -18,8 +18,8 @@ None
 - [x] **Phase 2: Prompt System** - Markdown-first loader, OpenAI structured output, Zod schemas, versioning
 - [x] **Phase 3: Transcript Ingestion** - YouTube URL parsing, RapidAPI integration, transcript storage
 - [x] **Phase 4: Content Extraction** - Tier router, inventory schema (Zod), extraction pipeline structure
-- [ ] **Phase 5: LinkedIn Output** - Strategist schema, Generator schema, voice layer structure (In progress)
-- [ ] **Phase 6: UI Core** - React app shell, video input, inventory browser, post preview
+- [x] **Phase 5: LinkedIn Output** - Strategist schema, strategist prompt, service layer
+- [ ] **Phase 6: UI Core** - React app shell, video input, inventory browser, post preview (In progress)
 - [ ] **Phase 7: Prompt Evaluation** - Version tracking, performance rating UI, comparison views
 - [ ] **Phase 8: Integration & Polish** - End-to-end flow, error handling, UX refinements
 
@@ -76,13 +76,21 @@ Plans:
 
 Plans:
 - [x] 05-01: LinkedIn Strategy Zod schemas (Pydantic → TypeScript conversion)
-- [ ] 05-02: Generator schema and voice layer types
+- [x] 05-02: Strategist prompt and service layer
 
 ### Phase 6: UI Core
 **Goal**: React app shell with video input, inventory browser, LinkedIn post preview
 **Depends on**: Phase 4, Phase 5
-**Research**: Unlikely (standard React patterns)
-**Plans**: TBD
+**Research**: Complete (06-RESEARCH.md)
+**Plans**: 6 plans
+
+Plans:
+- [x] 06-01: UI dependencies and shadcn/ui setup
+- [ ] 06-02: App shell with routing
+- [ ] 06-03: Video input component
+- [ ] 06-04: Inventory browser
+- [ ] 06-05: Post preview
+- [ ] 06-06: Layout and integration
 
 ### Phase 7: Prompt Evaluation
 **Goal**: Prompt version tracking, performance rating in UI, A/B comparison views
@@ -107,7 +115,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 | 2. Prompt System | 3/3 | Complete | 2026-01-11 |
 | 3. Transcript Ingestion | 2/2 | Complete | 2026-01-11 |
 | 4. Content Extraction | 3/3 | Complete | 2026-01-11 |
-| 5. LinkedIn Output | 1/2 | In progress | - |
-| 6. UI Core | 0/TBD | Not started | - |
+| 5. LinkedIn Output | 2/2 | Complete | 2026-01-11 |
+| 6. UI Core | 1/6 | In progress | - |
 | 7. Prompt Evaluation | 0/TBD | Not started | - |
 | 8. Integration & Polish | 0/TBD | Not started | - |
