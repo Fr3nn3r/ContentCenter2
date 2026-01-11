@@ -15,7 +15,7 @@ None
 - Decimal phases (2.1, 2.2): Urgent insertions (marked with INSERTED)
 
 - [x] **Phase 1: Foundation** - Project setup, TypeScript config, Vite/React/Tailwind scaffolding
-- [ ] **Phase 2: Prompt System** - Markdown-first loader, LangChain integration, structured output, versioning
+- [ ] **Phase 2: Prompt System** - Markdown-first loader, OpenAI structured output, Zod schemas, versioning
 - [ ] **Phase 3: Transcript Ingestion** - YouTube URL parsing, RapidAPI integration, transcript storage
 - [ ] **Phase 4: Content Extraction** - Tier router, inventory schema (Zod), extraction pipeline structure
 - [ ] **Phase 5: LinkedIn Output** - Strategist schema, Generator schema, voice layer structure
@@ -35,11 +35,16 @@ Plans:
 - [x] 01-01: Vite + React + TypeScript + Tailwind + folder structure
 
 ### Phase 2: Prompt System
-**Goal**: Markdown-first prompt loader with LangChain, structured output via Zod, prompt versioning infrastructure
+**Goal**: Markdown-first prompt loader with OpenAI SDK, structured output via Zod (like Pydantic), schema registry
 **Depends on**: Phase 1
-**Research**: Likely (LangChain integration)
-**Research topics**: LangChain TypeScript setup, structured output with Zod, multi-provider configuration
-**Plans**: TBD
+**Research**: Complete (02-RESEARCH.md)
+**Research topics**: OpenAI SDK TypeScript, structured output with Zod, gray-matter + nunjucks
+**Plans**: 3 plans
+
+Plans:
+- [ ] 02-01: Dependencies + OpenAI client setup
+- [ ] 02-02: Prompt types + markdown loader (gray-matter + nunjucks)
+- [ ] 02-03: Schema registry + integration utility
 
 ### Phase 3: Transcript Ingestion
 **Goal**: Fetch YouTube transcripts via RapidAPI, parse and store locally
@@ -86,7 +91,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 1/1 | Complete | 2026-01-11 |
-| 2. Prompt System | 0/TBD | Not started | - |
+| 2. Prompt System | 0/3 | Planned | - |
 | 3. Transcript Ingestion | 0/TBD | Not started | - |
 | 4. Content Extraction | 0/TBD | Not started | - |
 | 5. LinkedIn Output | 0/TBD | Not started | - |
