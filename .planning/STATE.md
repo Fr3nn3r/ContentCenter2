@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-01-11)
 ## Current Position
 
 Phase: 6 of 8 (UI Core)
-Plan: 4 of 6 in current phase
+Plan: 5 of 6 in current phase
 Status: In progress
-Last activity: 2026-01-11 — Completed 06-04-PLAN.md
+Last activity: 2026-01-11 — Completed 06-05-PLAN.md
 
-Progress: ████████░░ 75%
+Progress: ████████░░ 83%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 15
+- Total plans completed: 16
 - Phases completed: 5
-- Total execution time: ~2.2 hours
+- Total execution time: ~2.3 hours
 
 **By Phase:**
 
@@ -32,7 +32,7 @@ Progress: ████████░░ 75%
 | 3. Transcript Ingestion | 2/2 | Complete |
 | 4. Content Extraction | 3/3 | Complete |
 | 5. LinkedIn Output | 2/2 | Complete |
-| 6. UI Core | 4/6 | In progress |
+| 6. UI Core | 5/6 | In progress |
 
 ## Accumulated Context
 
@@ -92,6 +92,8 @@ Recent decisions affecting current work:
 - React Router v7 with createBrowserRouter
 - Pipeline hook pattern: useContentPipeline orchestrates multi-step flow
 - strategyStorage persists LinkedInStrategyOutput to data/strategies/
+- inventoryStorage persists ContentInventory to data/inventories/
+- Collapsible sections for secondary views (InventorySection pattern)
 
 ### Patterns Established
 
@@ -126,5 +128,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-01-11
-Stopped at: Completed 06-04-PLAN.md
+Stopped at: Completed 06-05-PLAN.md
 Resume file: None
