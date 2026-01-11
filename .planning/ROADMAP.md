@@ -1,0 +1,92 @@
+# Roadmap: ContentCenter
+
+## Overview
+
+Build a content extraction system that takes YouTube videos, extracts atomized content inventory via tiered chunking, and generates LinkedIn posts. The journey goes from project foundation through prompt infrastructure, ingestion pipeline, extraction schemas, output schemas, UI, prompt evaluation, and final integration.
+
+## Domain Expertise
+
+None
+
+## Phases
+
+**Phase Numbering:**
+- Integer phases (1, 2, 3): Planned milestone work
+- Decimal phases (2.1, 2.2): Urgent insertions (marked with INSERTED)
+
+- [ ] **Phase 1: Foundation** - Project setup, TypeScript config, Vite/React/Tailwind scaffolding
+- [ ] **Phase 2: Prompt System** - Markdown-first loader, LangChain integration, structured output, versioning
+- [ ] **Phase 3: Transcript Ingestion** - YouTube URL parsing, RapidAPI integration, transcript storage
+- [ ] **Phase 4: Content Extraction** - Tier router, inventory schema (Zod), extraction pipeline structure
+- [ ] **Phase 5: LinkedIn Output** - Strategist schema, Generator schema, voice layer structure
+- [ ] **Phase 6: UI Core** - React app shell, video input, inventory browser, post preview
+- [ ] **Phase 7: Prompt Evaluation** - Version tracking, performance rating UI, comparison views
+- [ ] **Phase 8: Integration & Polish** - End-to-end flow, error handling, UX refinements
+
+## Phase Details
+
+### Phase 1: Foundation
+**Goal**: Project scaffolding with TypeScript, Vite, React, Tailwind — ready for development
+**Depends on**: Nothing (first phase)
+**Research**: Unlikely (established patterns)
+**Plans**: TBD
+
+### Phase 2: Prompt System
+**Goal**: Markdown-first prompt loader with LangChain, structured output via Zod, prompt versioning infrastructure
+**Depends on**: Phase 1
+**Research**: Likely (LangChain integration)
+**Research topics**: LangChain TypeScript setup, structured output with Zod, multi-provider configuration
+**Plans**: TBD
+
+### Phase 3: Transcript Ingestion
+**Goal**: Fetch YouTube transcripts via RapidAPI, parse and store locally
+**Depends on**: Phase 1
+**Research**: Likely (external API)
+**Research topics**: RapidAPI endpoint format, response structure, error handling
+**Plans**: TBD
+
+### Phase 4: Content Extraction
+**Goal**: Tier router (< 40K / 40-100K / > 100K), inventory schema with Zod, extraction pipeline hooks (prompts user-provided)
+**Depends on**: Phase 2, Phase 3
+**Research**: Unlikely (internal schemas, user provides prompts)
+**Plans**: TBD
+
+### Phase 5: LinkedIn Output
+**Goal**: Strategist schema (format matching), Generator schema (post variations), voice layer structure (prompts user-provided)
+**Depends on**: Phase 4
+**Research**: Unlikely (internal schemas, user provides prompts)
+**Plans**: TBD
+
+### Phase 6: UI Core
+**Goal**: React app shell with video input, inventory browser, LinkedIn post preview
+**Depends on**: Phase 4, Phase 5
+**Research**: Unlikely (standard React patterns)
+**Plans**: TBD
+
+### Phase 7: Prompt Evaluation
+**Goal**: Prompt version tracking, performance rating in UI, A/B comparison views
+**Depends on**: Phase 6
+**Research**: Unlikely (internal feature design)
+**Plans**: TBD
+
+### Phase 8: Integration & Polish
+**Goal**: End-to-end flow validation, error handling, UX refinements
+**Depends on**: Phase 7
+**Research**: Unlikely (internal patterns)
+**Plans**: TBD
+
+## Progress
+
+**Execution Order:**
+Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
+
+| Phase | Plans Complete | Status | Completed |
+|-------|----------------|--------|-----------|
+| 1. Foundation | 0/TBD | Not started | - |
+| 2. Prompt System | 0/TBD | Not started | - |
+| 3. Transcript Ingestion | 0/TBD | Not started | - |
+| 4. Content Extraction | 0/TBD | Not started | - |
+| 5. LinkedIn Output | 0/TBD | Not started | - |
+| 6. UI Core | 0/TBD | Not started | - |
+| 7. Prompt Evaluation | 0/TBD | Not started | - |
+| 8. Integration & Polish | 0/TBD | Not started | - |
