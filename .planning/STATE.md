@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-01-11)
 
 **Core value:** Extraction quality — the inventory must capture every valuable atom from source transcripts
-**Current focus:** Phase 4 — Content Extraction
+**Current focus:** Phase 4 — Content Extraction (Complete)
 
 ## Current Position
 
-Phase: 4 of 8 (Content Extraction) — In progress
-Plan: 2 of 3 in Phase 4 — Complete
-Status: Ready for 04-03
-Last activity: 2026-01-11 — Completed 04-02-PLAN.md
+Phase: 4 of 8 (Content Extraction) — Complete
+Plan: 3 of 3 in Phase 4 — Complete
+Status: Phase 4 complete, ready for Phase 5
+Last activity: 2026-01-11 — Completed 04-03-PLAN.md
 
-Progress: ████░░░░░░ 40%
+Progress: █████░░░░░ 45%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 8
-- Phases completed: 3
-- Total execution time: ~1.5 hours
+- Total plans completed: 9
+- Phases completed: 4
+- Total execution time: ~1.6 hours
 
 **By Phase:**
 
@@ -30,7 +30,7 @@ Progress: ████░░░░░░ 40%
 | 1. Foundation | 1/1 | Complete |
 | 2. Prompt System | 3/3 | Complete |
 | 3. Transcript Ingestion | 2/2 | Complete |
-| 4. Content Extraction | 2/3 | In progress |
+| 4. Content Extraction | 3/3 | Complete |
 
 ## Accumulated Context
 
@@ -65,6 +65,9 @@ Recent decisions affecting current work:
 - Used .describe() extensively for OpenAI structured output compatibility
 - Temperature 0.3 for extraction prompts (consistent but allows natural variation)
 - max_tokens 16384 for large ContentInventory outputs
+- Tier thresholds: 40K/100K chars for tier1/tier2/tier3 boundaries
+- Only tier1 implemented in Phase 4; tier2/tier3 return TIER_NOT_IMPLEMENTED error
+- extractContent() as single entry point for extraction orchestration
 
 ### Patterns Established
 
@@ -77,6 +80,7 @@ Recent decisions affecting current work:
 - Storage modules in `src/storage/` for file persistence
 - Service modules in `src/services/` for orchestration
 - Cache-first fetching with optional refresh
+- Extraction module at `src/lib/extraction/` with barrel exports
 
 ### Deferred Issues
 
@@ -89,5 +93,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-01-11
-Stopped at: Completed 04-02-PLAN.md, ready for 04-03
+Stopped at: Completed 04-03-PLAN.md, Phase 4 complete
 Resume file: None

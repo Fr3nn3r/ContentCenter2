@@ -17,7 +17,7 @@ None
 - [x] **Phase 1: Foundation** - Project setup, TypeScript config, Vite/React/Tailwind scaffolding
 - [x] **Phase 2: Prompt System** - Markdown-first loader, OpenAI structured output, Zod schemas, versioning
 - [x] **Phase 3: Transcript Ingestion** - YouTube URL parsing, RapidAPI integration, transcript storage
-- [ ] **Phase 4: Content Extraction** - Tier router, inventory schema (Zod), extraction pipeline structure — In progress
+- [x] **Phase 4: Content Extraction** - Tier router, inventory schema (Zod), extraction pipeline structure
 - [ ] **Phase 5: LinkedIn Output** - Strategist schema, Generator schema, voice layer structure
 - [ ] **Phase 6: UI Core** - React app shell, video input, inventory browser, post preview
 - [ ] **Phase 7: Prompt Evaluation** - Version tracking, performance rating UI, comparison views
@@ -66,7 +66,7 @@ Plans:
 Plans:
 - [x] 04-01: ContentInventory Zod schema (Pydantic → TypeScript conversion)
 - [x] 04-02: Schema registry registration + extraction utilities
-- [ ] 04-03: Tier router and extraction pipeline structure
+- [x] 04-03: Tier router and extraction pipeline structure
 
 ### Phase 5: LinkedIn Output
 **Goal**: Strategist schema (format matching), Generator schema (post variations), voice layer structure (prompts user-provided)
@@ -102,7 +102,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 | 1. Foundation | 1/1 | Complete | 2026-01-11 |
 | 2. Prompt System | 3/3 | Complete | 2026-01-11 |
 | 3. Transcript Ingestion | 2/2 | Complete | 2026-01-11 |
-| 4. Content Extraction | 2/3 | In progress | - |
+| 4. Content Extraction | 3/3 | Complete | 2026-01-11 |
 | 5. LinkedIn Output | 0/TBD | Not started | - |
 | 6. UI Core | 0/TBD | Not started | - |
 | 7. Prompt Evaluation | 0/TBD | Not started | - |
