@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-01-11)
 ## Current Position
 
 Phase: 6 of 8 (UI Core)
-Plan: 1 of 6 in current phase
+Plan: 2 of 6 in current phase
 Status: In progress
-Last activity: 2026-01-11 — Completed 06-01-PLAN.md
+Last activity: 2026-01-11 — Completed 06-02-PLAN.md
 
-Progress: ██████░░░░ 60%
+Progress: ███████░░░ 65%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 12
+- Total plans completed: 13
 - Phases completed: 5
-- Total execution time: ~1.9 hours
+- Total execution time: ~2.0 hours
 
 **By Phase:**
 
@@ -32,7 +32,7 @@ Progress: ██████░░░░ 60%
 | 3. Transcript Ingestion | 2/2 | Complete |
 | 4. Content Extraction | 3/3 | Complete |
 | 5. LinkedIn Output | 2/2 | Complete |
-| 6. UI Core | 1/6 | In progress |
+| 6. UI Core | 2/6 | In progress |
 
 ## Accumulated Context
 
@@ -84,6 +84,9 @@ Recent decisions affecting current work:
 - shadcn/ui with new-york style and slate base color
 - Components copied to src/components/ui/ for customization
 - cn() utility combines clsx + tailwind-merge for class composition
+- IStorage<T, K> generic interface for storage abstraction
+- FileStorageAdapter<T> with Zod validation on load
+- Pre-configured storage instances in stores.ts
 
 ### Patterns Established
 
@@ -100,6 +103,7 @@ Recent decisions affecting current work:
 - Strategist module at `src/lib/strategist/` with barrel exports
 - Path aliases: `@/*` maps to `./src/*` for cleaner imports
 - UI components in `src/components/ui/` (shadcn pattern)
+- Storage abstraction: IStorage interface + concrete adapters (FileStorageAdapter)
 
 ### Deferred Issues
 
@@ -112,5 +116,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-01-11
-Stopped at: Completed 06-01-PLAN.md
+Stopped at: Completed 06-02-PLAN.md
 Resume file: None
