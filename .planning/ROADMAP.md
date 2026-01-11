@@ -14,7 +14,7 @@ None
 - Integer phases (1, 2, 3): Planned milestone work
 - Decimal phases (2.1, 2.2): Urgent insertions (marked with INSERTED)
 
-- [ ] **Phase 1: Foundation** - Project setup, TypeScript config, Vite/React/Tailwind scaffolding
+- [x] **Phase 1: Foundation** - Project setup, TypeScript config, Vite/React/Tailwind scaffolding
 - [ ] **Phase 2: Prompt System** - Markdown-first loader, LangChain integration, structured output, versioning
 - [ ] **Phase 3: Transcript Ingestion** - YouTube URL parsing, RapidAPI integration, transcript storage
 - [ ] **Phase 4: Content Extraction** - Tier router, inventory schema (Zod), extraction pipeline structure
@@ -29,7 +29,10 @@ None
 **Goal**: Project scaffolding with TypeScript, Vite, React, Tailwind — ready for development
 **Depends on**: Nothing (first phase)
 **Research**: Unlikely (established patterns)
-**Plans**: TBD
+**Plans**: 1 plan
+
+Plans:
+- [x] 01-01: Vite + React + TypeScript + Tailwind + folder structure
 
 ### Phase 2: Prompt System
 **Goal**: Markdown-first prompt loader with LangChain, structured output via Zod, prompt versioning infrastructure
@@ -82,7 +85,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 1/1 | Complete | 2026-01-11 |
 | 2. Prompt System | 0/TBD | Not started | - |
 | 3. Transcript Ingestion | 0/TBD | Not started | - |
 | 4. Content Extraction | 0/TBD | Not started | - |
