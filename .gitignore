@@ -36,3 +36,4 @@ scratch/
 
 # Runtime/cached data
 data/transcripts/
+.playwright-mcp/
