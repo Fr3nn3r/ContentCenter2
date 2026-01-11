@@ -1,8 +1,8 @@
 // Storage types and interfaces
 export * from './types';
 
-// File-based storage adapter
-export * from './file-adapter';
+// Browser-compatible memory adapter
+export * from './memory-adapter';
 
 // Pre-configured storage instances
 export * from './stores';
