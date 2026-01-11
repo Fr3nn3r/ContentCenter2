@@ -19,7 +19,7 @@ None
 - [x] **Phase 3: Transcript Ingestion** - YouTube URL parsing, RapidAPI integration, transcript storage
 - [x] **Phase 4: Content Extraction** - Tier router, inventory schema (Zod), extraction pipeline structure
 - [x] **Phase 5: LinkedIn Output** - Strategist schema, strategist prompt, service layer
-- [ ] **Phase 6: UI Core** - React app shell, video input, inventory browser, post preview (In progress)
+- [x] **Phase 6: UI Core** - React app shell, video input, inventory browser, post queue with triage
 - [ ] **Phase 7: Prompt Evaluation** - Version tracking, performance rating UI, comparison views
 - [ ] **Phase 8: Integration & Polish** - End-to-end flow, error handling, UX refinements
 
@@ -90,7 +90,7 @@ Plans:
 - [x] 06-03: App shell with Queue-first navigation
 - [x] 06-04: Video input form with pipeline
 - [x] 06-05: Post preview
-- [ ] 06-06: Layout and integration
+- [x] 06-06: Post Queue with triage workflow
 
 ### Phase 7: Prompt Evaluation
 **Goal**: Prompt version tracking, performance rating in UI, A/B comparison views
@@ -116,6 +116,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 | 3. Transcript Ingestion | 2/2 | Complete | 2026-01-11 |
 | 4. Content Extraction | 3/3 | Complete | 2026-01-11 |
 | 5. LinkedIn Output | 2/2 | Complete | 2026-01-11 |
-| 6. UI Core | 5/6 | In progress | - |
+| 6. UI Core | 6/6 | Complete | 2026-01-11 |
 | 7. Prompt Evaluation | 0/TBD | Not started | - |
 | 8. Integration & Polish | 0/TBD | Not started | - |

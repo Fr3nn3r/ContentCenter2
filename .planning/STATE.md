@@ -5,16 +5,16 @@
 See: .planning/PROJECT.md (updated 2026-01-11)
 
 **Core value:** Extraction quality — the inventory must capture every valuable atom from source transcripts
-**Current focus:** Phase 6 — UI Core (In Progress)
+**Current focus:** Phase 7 — Prompt Evaluation (Not Started)
 
 ## Current Position
 
-Phase: 6 of 8 (UI Core)
-Plan: 5 of 6 in current phase
-Status: In progress
-Last activity: 2026-01-11 — Completed 06-05-PLAN.md
+Phase: 7 of 8 (Prompt Evaluation)
+Plan: 0 of TBD in current phase
+Status: Ready to start
+Last activity: 2026-01-11 — Completed Phase 6 (06-06-PLAN.md)
 
-Progress: ████████░░ 83%
+Progress: █████████░ 91%
 
 ## Performance Metrics
 
@@ -32,7 +32,7 @@ Progress: ████████░░ 83%
 | 3. Transcript Ingestion | 2/2 | Complete |
 | 4. Content Extraction | 3/3 | Complete |
 | 5. LinkedIn Output | 2/2 | Complete |
-| 6. UI Core | 5/6 | In progress |
+| 6. UI Core | 6/6 | Complete |
 
 ## Accumulated Context
 
@@ -94,6 +94,9 @@ Recent decisions affecting current work:
 - strategyStorage persists LinkedInStrategyOutput to data/strategies/
 - inventoryStorage persists ContentInventory to data/inventories/
 - Collapsible sections for secondary views (InventorySection pattern)
+- MemoryStorageAdapter for browser-compatible in-memory storage
+- Browser detection in env.ts for graceful degradation without API layer
+- PostQueue with triage workflow (approve/reject/maybe) as the star of the UI
 
 ### Patterns Established
 
@@ -128,5 +131,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-01-11
-Stopped at: Completed 06-05-PLAN.md
+Stopped at: Completed Phase 6 (06-06-PLAN.md)
 Resume file: None
