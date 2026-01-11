@@ -1,5 +1,6 @@
 import { FileStorageAdapter } from './file-adapter';
 import { TranscriptSchema, type Transcript } from '../lib/youtube';
+import { LinkedInStrategyOutput, type LinkedInStrategyOutput as LinkedInStrategyOutputType } from '../schemas/linkedin-strategy';
 
 /**
  * Pre-configured storage instances for each entity type.
@@ -11,6 +12,7 @@ export const transcriptStorage = new FileStorageAdapter<Transcript>({
   schema: TranscriptSchema,
 });
 
-// Future: Add more stores as needed
-// export const inventoryStorage = new FileStorageAdapter<ContentInventory>({...});
-// export const postStorage = new FileStorageAdapter<LinkedInPost>({...});
+export const strategyStorage = new FileStorageAdapter<LinkedInStrategyOutputType>({
+  directory: './data/strategies',
+  schema: LinkedInStrategyOutput,
+});
