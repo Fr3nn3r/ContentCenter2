@@ -65,7 +65,7 @@ Plans:
 
 Plans:
 - [x] 04-01: ContentInventory Zod schema (Pydantic → TypeScript conversion)
-- [ ] 04-02: Schema registry registration + extraction utilities
+- [x] 04-02: Schema registry registration + extraction utilities
 - [ ] 04-03: Tier router and extraction pipeline structure
 
 ### Phase 5: LinkedIn Output
@@ -102,7 +102,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 | 1. Foundation | 1/1 | Complete | 2026-01-11 |
 | 2. Prompt System | 3/3 | Complete | 2026-01-11 |
 | 3. Transcript Ingestion | 2/2 | Complete | 2026-01-11 |
-| 4. Content Extraction | 1/3 | In progress | - |
+| 4. Content Extraction | 2/3 | In progress | - |
 | 5. LinkedIn Output | 0/TBD | Not started | - |
 | 6. UI Core | 0/TBD | Not started | - |
 | 7. Prompt Evaluation | 0/TBD | Not started | - |
