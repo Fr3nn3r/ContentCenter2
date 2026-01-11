@@ -10,7 +10,7 @@ import type { z } from 'zod';
 // Import schemas here as they are created
 import { ExampleOutput } from './example';
 import { ContentInventory } from './content-inventory';
-// Example: import { LinkedInPost } from './linkedin-post';
+import { LinkedInStrategyOutput } from './linkedin-strategy';
 
 /**
  * Central registry mapping schema names to Zod schemas.
@@ -19,8 +19,7 @@ import { ContentInventory } from './content-inventory';
 export const schemaRegistry = {
   ExampleOutput,
   ContentInventory,
-  // Additional schemas will be added here as they are created
-  // LinkedInPost,
+  LinkedInStrategyOutput,
 } as const;
 
 /**
