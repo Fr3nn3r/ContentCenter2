@@ -28,9 +28,13 @@ export function useContentPipeline() {
 
   const mutation = useMutation({
     mutationFn: async (url: string) => {
+      console.log('[Pipeline] Starting with URL:', url);
+
       // Stage 1: Fetch transcript
       setStage('transcript');
+      console.log('[Pipeline] Fetching transcript...');
       const transcriptResult = await getTranscript(url);
+      console.log('[Pipeline] Transcript result:', transcriptResult.success);
       if (!transcriptResult.success) {
         throw new Error(transcriptResult.error.message);
       }

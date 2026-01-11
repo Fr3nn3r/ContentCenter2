@@ -91,7 +91,7 @@ export type HookOption = z.infer<typeof HookOption>;
 export const HookRecommendation = z.object({
   primary: HookOption.describe('Recommended hook'),
   alternatives: z.array(HookOption).default([]).describe('Other viable hooks (max 2)'),
-  hook_notes: z.string().optional().describe('Any notes on hook selection or adaptation needed'),
+  hook_notes: z.string().nullable().optional().describe('Any notes on hook selection or adaptation needed'),
 }).describe('Hook recommendation for a specific post');
 
 export type HookRecommendation = z.infer<typeof HookRecommendation>;
@@ -140,7 +140,7 @@ export const DroppedItem = z.object({
   reason: DropReason.describe('Why this item was dropped'),
   reason_detail: z.string().describe('Specific explanation'),
   salvageable: z.boolean().describe('Could this be rescued with enrichment?'),
-  salvage_suggestion: z.string().optional().describe('How to salvage if possible'),
+  salvage_suggestion: z.string().nullable().optional().describe('How to salvage if possible'),
 }).describe('Item that did not make the queue');
 
 export type DroppedItem = z.infer<typeof DroppedItem>;

@@ -39,7 +39,14 @@ export function VideoInputForm({ onSubmit, isLoading = false, loadingStage, erro
   });
 
   const handleFormSubmit = async (data: VideoInputFormData) => {
-    await onSubmit(data.url);
+    console.log('[Form] Submitting with URL:', data.url);
+    try {
+      await onSubmit(data.url);
+      console.log('[Form] Submit successful');
+    } catch (err) {
+      console.error('[Form] Submit error:', err);
+      throw err;
+    }
     reset();
   };
 
