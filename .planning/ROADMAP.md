@@ -88,7 +88,7 @@ Plans:
 - [x] 06-01: UI dependencies and shadcn/ui setup
 - [x] 06-02: Storage abstraction layer
 - [x] 06-03: App shell with Queue-first navigation
-- [ ] 06-04: Inventory browser
+- [x] 06-04: Video input form with pipeline
 - [ ] 06-05: Post preview
 - [ ] 06-06: Layout and integration
 
@@ -116,6 +116,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 | 3. Transcript Ingestion | 2/2 | Complete | 2026-01-11 |
 | 4. Content Extraction | 3/3 | Complete | 2026-01-11 |
 | 5. LinkedIn Output | 2/2 | Complete | 2026-01-11 |
-| 6. UI Core | 3/6 | In progress | - |
+| 6. UI Core | 4/6 | In progress | - |
 | 7. Prompt Evaluation | 0/TBD | Not started | - |
 | 8. Integration & Polish | 0/TBD | Not started | - |

@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-01-11)
 ## Current Position
 
 Phase: 6 of 8 (UI Core)
-Plan: 3 of 6 in current phase
+Plan: 4 of 6 in current phase
 Status: In progress
-Last activity: 2026-01-11 — Completed 06-03-PLAN.md
+Last activity: 2026-01-11 — Completed 06-04-PLAN.md
 
-Progress: ███████░░░ 70%
+Progress: ████████░░ 75%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 14
+- Total plans completed: 15
 - Phases completed: 5
-- Total execution time: ~2.1 hours
+- Total execution time: ~2.2 hours
 
 **By Phase:**
 
@@ -32,7 +32,7 @@ Progress: ███████░░░ 70%
 | 3. Transcript Ingestion | 2/2 | Complete |
 | 4. Content Extraction | 3/3 | Complete |
 | 5. LinkedIn Output | 2/2 | Complete |
-| 6. UI Core | 3/6 | In progress |
+| 6. UI Core | 4/6 | In progress |
 
 ## Accumulated Context
 
@@ -90,6 +90,8 @@ Recent decisions affecting current work:
 - Queue-first navigation (post queue is the star per CONTEXT.md)
 - Zustand store for view state and triage decisions
 - React Router v7 with createBrowserRouter
+- Pipeline hook pattern: useContentPipeline orchestrates multi-step flow
+- strategyStorage persists LinkedInStrategyOutput to data/strategies/
 
 ### Patterns Established
 
@@ -110,6 +112,8 @@ Recent decisions affecting current work:
 - Zustand store pattern: useAppStore with selector functions
 - Layout pattern: AppShell with Outlet for page routing
 - Pages in `src/pages/` with barrel exports
+- Custom hooks in `src/hooks/` with barrel exports
+- Loading stage labels for user feedback during async operations
 
 ### Deferred Issues
 
@@ -122,5 +126,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-01-11
-Stopped at: Completed 06-03-PLAN.md
+Stopped at: Completed 06-04-PLAN.md
 Resume file: None
